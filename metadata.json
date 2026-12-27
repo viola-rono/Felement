@@ -1,0 +1,6 @@
+{
+  "name": "Telefam",
+  "description": "Cross-platform developer community app with secure phone OTP, Google and Apple sign-in, profile setup with avatar cropping, C++ core engine, Ktor backend, and PostgreSQL RLS.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
